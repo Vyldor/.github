@@ -1,6 +1,8 @@
 # Vyldor
 
-[Vyldor](https://www.vyldor.com/?from=githubprofile) helps teams that sell AI subscriptions compare each customer's payment with the cost of serving them. Here are three ways to check a plan before changing its price.
+[Vyldor](https://www.vyldor.com/?from=githubprofile) helps teams that sell AI subscriptions compare each customer's payment with the cost of serving them. [Check one customer in your browser](https://vyldor.github.io/voice-ai-margin/quick.html) with just the monthly payment and AI cost. No account or file needed.
+
+For a recurring check, [run a monthly report on your own SQLite data](https://github.com/Vyldor/ai-usage-cap-replay/blob/main/MONITOR.md). It reconciles two closed months and counts loss-making accounts even when the business is profitable overall.
 
 ### Are long calls eating the monthly fee?
 

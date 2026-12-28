@@ -4,6 +4,10 @@
 
 For a recurring check, [run a monthly report on your own SQLite data](https://github.com/Vyldor/ai-usage-cap-replay/blob/main/MONITOR.md). It reconciles two closed months and counts loss-making accounts even when the business is profitable overall.
 
+### Did all of your extra minutes make it onto the invoice?
+
+[Check one invoice](https://vyldor.github.io/voice-ai-margin/recovery.html) or [connect Vapi and Stripe locally](https://github.com/Vyldor/ai-usage-cap-replay/blob/main/RECOVERY.md). Pool minutes across dedicated assistants and subtract the included allowance and free minutes. The monitor flags discrepancies for review without changing the invoice.
+
 ### Are long calls eating the monthly fee?
 
 [Compare two voice AI accounts](https://vyldor.github.io/voice-ai-margin/#compare) · [Source and tests](https://github.com/Vyldor/voice-ai-margin)

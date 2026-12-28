@@ -6,7 +6,7 @@ For a recurring check, [run a monthly report on your own SQLite data](https://gi
 
 ### Did all of your extra minutes make it onto the invoice?
 
-[Check one invoice](https://vyldor.github.io/voice-ai-margin/recovery.html) or [connect Vapi and Stripe locally](https://github.com/Vyldor/ai-usage-cap-replay/blob/main/RECOVERY.md). Pool minutes across dedicated assistants and subtract the included allowance and free minutes. The monitor flags discrepancies for review without changing the invoice.
+[Check one invoice](https://vyldor.github.io/voice-ai-margin/recovery.html) or [connect Vapi US and Stripe in Vyldor](https://www.vyldor.com/app/recovery). Pool minutes across dedicated assistants and subtract the included allowance and free minutes. The monitor flags discrepancies for review without changing the invoice.
 
 ### Are long calls eating the monthly fee?
 
